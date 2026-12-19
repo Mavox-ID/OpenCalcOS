@@ -6,6 +6,7 @@
 docs
 busybox/docs
 ndless/ndless-sdk/thirdparty/freetype2/docs
+ndless/docs
 
 # Configs for Mavox-ID
 
