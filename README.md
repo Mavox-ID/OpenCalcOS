@@ -11,7 +11,7 @@ OpenCalcOS is a complete, all-in-one toolkit designed to turn your TI-Nspire CX 
 
 ## Features
 
-* **Beep (`zCalc.tns`)**: A modified Beep kernel optimized specifically for the TI-Nspire CX architecture.
+* **Beep (`zCalc.tns`)**: A modified Beep kernel optimized specifically for the TI-Nspire CX architecture
 * **CalcFS (`CalcFS.tns`)**: A custom, temporary file system packed with a ready-to-build **BusyBox**, providing a full suite of POSIX commands.
 * **Custom Loader (`Loader.tns`)**: A smart bootloader that prepares the environment, maps memory addresses, unpacks the file system, and safely boots the kernel.
 * **Integrated Ndless**: Comes with a fully automated build environment for Ndless, allowing you to easily jailbreak your calculator and run unofficial compiled `.tns` packages.
