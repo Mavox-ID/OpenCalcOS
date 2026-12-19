@@ -61,7 +61,7 @@ cd ..
 
 ```
 
-Once the build is successful, a new `build/` directory will be created. This folder will contain all the `.tns` files needed for your calculator.
+Once the build is successful, a new `build/` directory will be created. This folder will contain all the `.tns` files needed for your calculator
 
 ## Installation & Usage
 
