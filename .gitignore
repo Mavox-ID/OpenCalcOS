@@ -1,14 +1,14 @@
-# Github.
+# Github
 .git
 .github
 
-# Docs.
+# Docs
 docs
 busybox/docs
 ndless/ndless-sdk/thirdparty/freetype2/docs
 ndless/docs
 
-# Configs for Mavox-ID.
+# Configs for Mavox-ID
 
 busybox/.config.txt
 kernel/.config.txt
